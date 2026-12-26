@@ -7,7 +7,7 @@
   <p><a href="#features">Features</a> · <a href="#installation">Installation</a> · <a href="#release-history">Release history</a></p>
 </div>
 
-> **Development preview.** The historical build archive is being assembled. The versions catalogued here are pre-release builds. Version 0.2.1 is in development; no stable 1.0 release has been published yet. Archived builds may contain known issues.
+> **Development preview.** The seven downloads in this repository are archived pre-release builds. Version 0.2.1 is in development; no stable 1.0 release has been published yet. Archived builds may contain known issues.
 
 ## Why Lutetium?
 
@@ -28,7 +28,7 @@ Moving between windows should not require an extra click every time. Lutetium br
 
 ## Installation
 
-1. Once the historical downloads have been uploaded, open the **[Releases](https://github.com/SumireNotme/Lutetium/releases)** section and choose an archived build. Read its release notes first.
+1. Open the **[Releases](https://github.com/SumireNotme/Lutetium/releases)** section and choose an archived build. Read its release notes first.
 2. Download `Lutetium-<version>-win-x64.zip` and extract all files together into a writable folder.
 3. Exit other focus-switching utilities, then run `Lutetium.exe`.
 4. Open **Window Focus**, enable the feature, and choose a mode for each display.
@@ -47,17 +47,17 @@ The shortcuts and available controls may differ in older versions. Windows can r
 
 ## Release history
 
-The archive preserves the project's original development milestones. These are local build dates, not the dates on which the archives were uploaded to GitHub.
+The archive preserves the project's original development milestones. These are local build dates, not the dates on which the archives were uploaded to GitHub. Each archived release includes the original portable ZIP, a source snapshot, and SHA-256 checksums. Download the named source ZIP from the release assets rather than GitHub’s automatically generated source archive.
 
 | Version | Build date | Milestone |
 | --- | --- | --- |
-| **0.2.0** | Dec 20, 2026 | Local beta: stronger startup handling, tray recovery and expanded diagnostic coverage. |
-| **0.1.5** | Dec 20, 2026 | Introduced Restore on entry and per-display focus history. |
-| **0.1.4** | Dec 19, 2026 | Updated manual focus protection and regression coverage. |
-| **0.1.3** | Dec 19, 2026 | Added focus lock, configurable shortcuts, application exclusions, manual selection protection and OSD. |
-| **0.1.2** | Dec 18, 2026 | Improved diagnostic evidence and activation timing analysis. |
-| **0.1.1** | Dec 18, 2026 | Introduced per-monitor focus modes and stale-request cancellation. |
-| **0.1.0** | Dec 18, 2026 | First local test build: hover-to-focus, delay, Ctrl pause, GUI and tray. |
+| **[0.2.0](https://github.com/SumireNotme/Lutetium/releases/tag/v0.2.0)** | Dec 20, 2026 | Local beta: stronger startup handling, tray recovery and expanded diagnostic coverage. |
+| **[0.1.5](https://github.com/SumireNotme/Lutetium/releases/tag/v0.1.5)** | Dec 20, 2026 | Introduced Restore on entry and per-display focus history. |
+| **[0.1.4](https://github.com/SumireNotme/Lutetium/releases/tag/v0.1.4)** | Dec 19, 2026 | Updated manual focus protection and regression coverage. |
+| **[0.1.3](https://github.com/SumireNotme/Lutetium/releases/tag/v0.1.3)** | Dec 19, 2026 | Added focus lock, configurable shortcuts, application exclusions, manual selection protection and OSD. |
+| **[0.1.2](https://github.com/SumireNotme/Lutetium/releases/tag/v0.1.2)** | Dec 18, 2026 | Improved diagnostic evidence and activation timing analysis. |
+| **[0.1.1](https://github.com/SumireNotme/Lutetium/releases/tag/v0.1.1)** | Dec 18, 2026 | Introduced per-monitor focus modes and stale-request cancellation. |
+| **[0.1.0](https://github.com/SumireNotme/Lutetium/releases/tag/v0.1.0)** | Dec 18, 2026 | First local test build: hover-to-focus, delay, Ctrl pause, GUI and tray. |
 
 ## License
 
