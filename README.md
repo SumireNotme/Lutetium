@@ -7,7 +7,7 @@
   <p><a href="#features">Features</a> · <a href="#installation">Installation</a> · <a href="#release-history">Release history</a></p>
 </div>
 
-> **Development preview.** The downloads in this repository are archived pre-release builds. Version 0.2.1 is in development; no stable 1.0 release has been published yet. Archived builds may contain known issues.
+> **Development preview.** The historical build archive is being assembled. The versions catalogued here are pre-release builds. Version 0.2.1 is in development; no stable 1.0 release has been published yet. Archived builds may contain known issues.
 
 ## Why Lutetium?
 
@@ -28,7 +28,7 @@ Moving between windows should not require an extra click every time. Lutetium br
 
 ## Installation
 
-1. Open the **[Releases](https://github.com/SumireNotme/Lutetium/releases)** section and choose an archived build. Read its release notes first.
+1. Once the historical downloads have been uploaded, open the **[Releases](https://github.com/SumireNotme/Lutetium/releases)** section and choose an archived build. Read its release notes first.
 2. Download `Lutetium-<version>-win-x64.zip` and extract all files together into a writable folder.
 3. Exit other focus-switching utilities, then run `Lutetium.exe`.
 4. Open **Window Focus**, enable the feature, and choose a mode for each display.
