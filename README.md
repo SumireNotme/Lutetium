@@ -7,7 +7,7 @@
   <p><a href="#features">Features</a> · <a href="#installation">Installation</a> · <a href="#release-history">Release history</a></p>
 </div>
 
-> **Development preview.** The seven downloads in this repository are archived pre-release builds. Version 0.2.1 is in development; no stable 1.0 release has been published yet. Archived builds may contain known issues.
+**[Download Lutetium 1.0.0 for Windows 11 x64](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-win-x64.zip)** · [Release notes](https://github.com/SumireNotme/Lutetium/releases/tag/v1.0.0) · [SHA-256](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-win-x64.sha256) · [Watch the trailer (MP4, 25 s)](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-trailer.mp4)
 
 ## Why Lutetium?
 
@@ -22,35 +22,60 @@ Moving between windows should not require an extra click every time. Lutetium br
 | Manual focus protection | Temporarily preserves an explicit window selection, such as Alt+Tab or a taskbar choice. |
 | Temporary controls | Hold Left Ctrl to pause, use a configurable shortcut to lock focus, or exclude individual applications. |
 | Portable operation | Settings are kept beside the application. No administrator privileges are required for ordinary use. |
-| Local diagnostics | Optional diagnostic reporting helps investigate focus behaviour. Reports can reveal activity patterns and should be kept private. |
+| Local diagnostics | Use Capture to save a report when a switch surprises you. Reports can reveal activity patterns and should be kept private. |
 
-**Example:** read documentation on a secondary display, then move the pointer back to the main display. In Restore on entry mode, Lutetium attempts to reactivate the last eligible window there, instead of automatically switching to whatever happens to be beneath the pointer. If that window is no longer available, the engine checks the pointer's current target.
+Read documentation on a secondary display, then move the pointer back to the main display. In Restore on entry mode, Lutetium attempts to reactivate the last eligible window there, instead of automatically switching to whatever happens to be beneath the pointer. If that window is no longer available, the engine checks the pointer's current target.
+
+<p align="center">
+  <a href="assets/window-focus.png"><img src="assets/window-focus.png" alt="Window Focus settings with two example displays" width="48%"></a>
+  <a href="assets/hotkeys.png"><img src="assets/hotkeys.png" alt="Hotkeys and application exclusions" width="48%"></a>
+</p>
 
 ## Installation
 
-1. Open the **[Releases](https://github.com/SumireNotme/Lutetium/releases)** section and choose an archived build. Read its release notes first.
-2. Download `Lutetium-<version>-win-x64.zip` and extract all files together into a writable folder.
-3. Exit other focus-switching utilities, then run `Lutetium.exe`.
-4. Open **Window Focus**, enable the feature, and choose a mode for each display.
+1. Download the [portable ZIP](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-win-x64.zip) and extract all five files together into a writable folder.
+2. Exit other focus utilities and older copies of Lutetium. Run `Lutetium.exe` as your normal user.
+3. Open **Window Focus**, enable it and choose a mode for each display. Start with the default delay of 100 ms.
+4. Close the settings window to keep the engine running in the tray. Choose **Exit** from the tray to stop it.
 
-On a clean 0.2.0 installation, automatic focus is off until explicitly enabled. Existing settings may be retained when moving or updating a portable installation. To remove Lutetium, first disable **Start with Windows**, select **Exit** from the tray, and then remove its folder if you no longer need its local settings or reports.
+On a clean installation, automatic focus and **Start with Windows** are off. When upgrading, exit first and copy only `data\settings.toml` into the new folder's `data` directory. Saved settings take effect immediately. Launch the new copy once to refresh an enabled startup entry. For removal, disable startup, exit and remove the folder when you no longer need its local data.
 
-Default shortcuts in 0.2.0:
+### Default shortcuts
 
 | Shortcut | Action |
 | --- | --- |
 | `Left Ctrl` (hold) | Pause automatic focus |
 | `Win` + `Shift` + `Q` | Toggle temporary focus lock |
 | `Win` + `Ctrl` + `Shift` + `Q` | Toggle an exclusion for the active application |
+| `Win` + `Alt` + `F10` | Mark an incident in diagnostics |
 
-The shortcuts and available controls may differ in older versions. Windows can refuse activation of some windows, and historical builds are not guaranteed to handle every application or desktop state.
+### Limits and privacy
+
+- Windows can refuse activation of protected or unresponsive windows. Pause focus when using fullscreen applications that must stay active. Display history lasts until the engine exits.
+- Both executables are unsigned. Windows or antivirus software may warn about them or quarantine a file. Check the [published SHA-256](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-win-x64.sha256) with `Get-FileHash .\Lutetium-1.0.0-win-x64.zip -Algorithm SHA256` and review protection history if a file is missing. Keep security controls enabled.
+- Settings and diagnostics stay in `data` beside the executables. Full Trace is on by default and records detailed timing when focus is enabled. Settings can contain application paths and logs can reveal activity patterns. Keep them private.
+
+See the [quick start](docs/START.txt) or [инструкция на русском](docs/START-RU.txt) for more details.
+
+## Build from source
+
+Use Windows 11 x64, stable Rust for `x86_64-pc-windows-msvc`, Visual Studio C++ Build Tools, the Windows SDK, PowerShell 7 and Python 3.11 or later. Close Lutetium before testing or packaging. From the repository root in an x64 developer PowerShell session, run
+
+```powershell
+. .\scripts\env.ps1
+cargo test --locked --workspace --release -- --test-threads=1
+.\scripts\release.ps1 -StageOnly
+```
+
+The script uses the locked workspace, builds both executables, checks notices and writes the portable ZIP and hashes to `work\package-1.0.0`. Cargo downloads dependencies as needed. The [source package](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-source.zip) also includes the original crate archives for the Windows release and its build dependencies. Their checksums are in `Cargo.lock`.
 
 ## Release history
 
-The archive preserves the project's original development milestones. These are local build dates, not the dates on which the archives were uploaded to GitHub. Each archived release includes the original portable ZIP, a source snapshot, and SHA-256 checksums. Download the named source ZIP from the release assets rather than GitHub’s automatically generated source archive.
+The dates below are the original build dates. The seven earlier releases preserve the original ZIPs, source snapshots and checksums. For older builds, use the named source ZIP attached to each release. See the [changelog](CHANGELOG.md) for the final stabilization work.
 
 | Version | Build date | Milestone |
 | --- | --- | --- |
+| **[1.0.0](https://github.com/SumireNotme/Lutetium/releases/tag/v1.0.0)** | Dec 27, 2026 | First stable release with the focus and recovery fixes tested in 0.2.1. |
 | **[0.2.0](https://github.com/SumireNotme/Lutetium/releases/tag/v0.2.0)** | Dec 20, 2026 | Local beta: stronger startup handling, tray recovery and expanded diagnostic coverage. |
 | **[0.1.5](https://github.com/SumireNotme/Lutetium/releases/tag/v0.1.5)** | Dec 20, 2026 | Introduced Restore on entry and per-display focus history. |
 | **[0.1.4](https://github.com/SumireNotme/Lutetium/releases/tag/v0.1.4)** | Dec 19, 2026 | Updated manual focus protection and regression coverage. |
@@ -61,4 +86,4 @@ The archive preserves the project's original development milestones. These are l
 
 ## License
 
-Lutetium's own code is licensed under the [GNU General Public License v3.0 only](LICENSE) (GPL-3.0-only). Third-party notices are included with the original Windows packages. Archived builds are provided without warranty.
+Lutetium's own code is licensed under the [GNU General Public License v3.0 only](LICENSE) (GPL-3.0-only). Third-party notices are included with the original Windows packages. All builds are provided without warranty.

@@ -1,0 +1,11 @@
+[package]
+name = "lutetium"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+windows-sys.workspace = true
+common.workspace = true
+slint = { version = "=1.19.1", default-features = false, features = ["std","compat-1-18","backend-winit","renderer-software","software-renderer-systemfonts","accessibility","raw-window-handle-06"] }
+raw-window-handle = "0.6"

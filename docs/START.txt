@@ -1,0 +1,55 @@
+Lutetium 1.0.0   |   Windows 11 x64   |   GPL-3.0-only
+https://github.com/SumireNotme/Lutetium
+
+Getting started
+
+1. Extract the entire ZIP into a writable folder. Keep both executables
+   together. Exit any other focus utility and older copies of Lutetium.
+2. Run Lutetium.exe as your normal user. On a clean installation, automatic
+   focus and Start with Windows are off. Open Window Focus to enable it.
+3. Choose a delay and a mode for each display. With Always, hovering over
+   an eligible window activates it after the delay (100 ms by default).
+   Restore on entry tries once to restore the last active window on that
+   screen. If unavailable, it checks the window under the pointer. Disabled
+   leaves that display alone. History lasts until the engine exits.
+4. Closing the settings window leaves the engine in the tray. To stop it,
+   select Exit from the tray. To uninstall, first turn off Start with
+   Windows, exit, then remove the folder when you no longer need its data.
+
+Keeping control
+
+Hold Left Ctrl to pause. In Always mode, releasing it starts a fresh delay.
+Dragging, menus, capture and other guards can prevent activation. After an
+explicit switch with Alt+Tab, Win+Tab or the taskbar, move the pointer over
+the visible part of the selected window for 200 ms by default or click
+another window. Manual Focus Protection and its delay can be adjusted.
+
+Win+Shift+Q toggles the focus lock. Clicking another window also releases it.
+Win+Ctrl+Shift+Q toggles an exclusion for the active application. Both
+shortcuts can be changed. Win+Alt+F10 marks an incident for diagnostics.
+
+Updating or moving
+
+Exit first. Extract to a new folder. To keep preferences, copy just
+data\settings.toml to the new data folder before launching. Saved settings
+take effect immediately, including focus and startup if enabled. Launch
+the new copy once to refresh an enabled startup entry. Keep the old folder
+for rollback. If you see "Off for this session only", fix write access
+and save the disabled setting. Restarting may otherwise turn focus back on.
+
+Troubleshooting and privacy
+
+Windows may deny activation, especially for protected or unresponsive
+windows. A fullscreen application can lose focus. Disable focus for games
+if needed. If the engine is missing, verify both files, check the ZIP
+against its SHA-256 and review your antivirus history. The executables are
+unsigned and can trigger reputation warnings. Do not disable protection
+or add blanket exceptions. Use Reconnect after resolving the cause.
+
+Settings and diagnostics stay in data beside the executables. Full Trace
+adds detailed timing information. Reports can reveal activity patterns,
+and settings may contain application paths. Keep these files private.
+Use Capture to save a report. Logs are under data\logs\field-020. Recording
+stops when the archive reaches its limits. Move old logs only after Exit.
+
+See LICENSE.txt and THIRD-PARTY.txt. Provided without warranty.

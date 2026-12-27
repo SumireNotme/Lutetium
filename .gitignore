@@ -1,0 +1,17 @@
+/.tools/
+/target/
+/dist/
+/work/
+/.xwin-cache/
+*.pdb
+*.log
+*.jsonl
+**/data/
+*.zip
+*.tmp
+*.dmp
+*.bak
+/.idea/
+/.vscode/
+
+__pycache__/
