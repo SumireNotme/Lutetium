@@ -7,7 +7,7 @@
   <p><a href="#features">Features</a> · <a href="#installation">Installation</a> · <a href="#release-history">Release history</a></p>
 </div>
 
-**[Download Lutetium 1.0.0 for Windows 11 x64](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-win-x64.zip)** · [Release notes](https://github.com/SumireNotme/Lutetium/releases/tag/v1.0.0) · [SHA-256](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-win-x64.sha256) · [Watch the trailer (MP4, 25 s)](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-trailer.mp4)
+**[Download Lutetium 1.0.0 for Windows 11 x64](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-win-x64.zip)** · [Release notes](https://github.com/SumireNotme/Lutetium/releases/tag/v1.0.0) · [SHA-256](https://github.com/SumireNotme/Lutetium/releases/download/v1.0.0/Lutetium-1.0.0-win-x64.sha256)
 
 ## Why Lutetium?
 
